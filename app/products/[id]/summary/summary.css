@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gray-300;
+}
+
+.summary-container {
+  width: fit-content;
+  margin: 10rem auto auto;
+  @apply box-border;
+  @apply bg-blue-500;
+  @apply p-1;
+  @apply rounded-md;
+}
+
+.add-to-cart-btn {
+  cursor: pointer;
+  width: fit-content;
+  display: block;
+  margin: 1rem auto auto;
+}
+
+.summary-quantity {
+  width: 3rem;
+}
